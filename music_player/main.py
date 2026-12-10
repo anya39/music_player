@@ -1,0 +1,23 @@
+import time
+import machine
+from machine import Pin, SPI, UART
+
+#pin setup ----
+spi = SPI(0, baudrate=40000000, polarity=0, phase=0, sck=Pin(18), mosi=Pin(19))
+res = Pin(20, Pin.OUT)
+dc  = Pin(21, Pin.OUT)
+cs  = Pin(17, Pin.OUT)
+blk = Pin(22, Pin.OUT)
+
+#button setup
+button1 = Pin(0, Pin.IN, Pin.PULL_UP)
+button2 = Pin(1, Pin.IN, Pin.PULL_UP)
+button3 = Pin(2, Pin.IN, Pin.PULL_UP)
+button4 = Pin(3, Pin.IN, Pin.PULL_UP)
+button5 = Pin(10,Pin.IN, Pin.PULL_UP)
+
+
+#ui states
+state_welcome = 0
+state_menu = 1
+state_playing = 2
