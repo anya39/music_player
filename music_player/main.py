@@ -1,6 +1,8 @@
 import time
 import machine
 from machine import Pin, SPI, UART
+import st7789py as st7789
+import vga1_16x32_large_font as font
 
 #pin setup ----
 spi = SPI(0, baudrate=40000000, polarity=0, phase=0, sck=Pin(18), mosi=Pin(19))
@@ -15,7 +17,6 @@ button2 = Pin(1, Pin.IN, Pin.PULL_UP)
 button3 = Pin(2, Pin.IN, Pin.PULL_UP)
 button4 = Pin(3, Pin.IN, Pin.PULL_UP)
 button5 = Pin(10,Pin.IN, Pin.PULL_UP)
-
 
 #ui states
 state_welcome = 0
