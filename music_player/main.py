@@ -22,3 +22,16 @@ button5 = Pin(10,Pin.IN, Pin.PULL_UP)
 state_welcome = 0
 state_menu = 1
 state_playing = 2
+
+#initialize screen
+display = st7789.ST7789(
+    spi, 240, 240,
+    reset=res,
+    cs=cs,
+    dc=dc,
+    backlight=blk,
+    rotation=0
+)
+
+display.fill(st7789.BLUE)
+display.text(font, "Test", 80, 80, st7789.CYAN)
