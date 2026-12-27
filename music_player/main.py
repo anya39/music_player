@@ -65,8 +65,8 @@ def draw_playing():
         display.text(font, "pop", 10, 0, LIGHT_PURPLE)
         display.text(font, "I've Seen It", 10, 60, st7789.WHITE)
     elif menu_index == 2:
-        display.text(font, "senior year", 10, 0, LIGHT_PURPLE)
-        display.text(font, "Sign of The Times", 10, 60, st7789.WHITE)
+        display.text(font, "senior year", 10, 0, LIGHT_PURPLE) 
+        display.text(font, "Sign of The Times", 10, 60, st7789.WHITE) # need to make title in smaller font
     
 
 current_state = state_menu
